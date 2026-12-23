@@ -1,9 +1,8 @@
 module github.com/groupdocs-assembly-cloud/groupdocs-assembly-cloud-go
 
-go 1.13
+go 1.23.0
 
 require (
-	github.com/google/uuid v1.1.1
-	golang.org/x/net v0.0.0-20190108225652-1e06a53dbb7e
-	golang.org/x/oauth2 v0.0.0-20191202225959-858c2ad4c8b6
+	github.com/antihax/optional v1.0.0
+	golang.org/x/oauth2 v0.22.0
 )
